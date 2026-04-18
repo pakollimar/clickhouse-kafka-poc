@@ -1,0 +1,12 @@
+<clickhouse>
+  <!-- Default user config - allows access from all networks (for POC) -->
+  <users>
+    <default>
+      <!-- Allow connections from all IPs -->
+      <networks>
+        <ip>::/0</ip>
+        <ip>0.0.0.0/0</ip>
+      </networks>
+    </default>
+  </users>
+</clickhouse>
